@@ -1,0 +1,467 @@
+﻿Geography,Population,RANK,Ancestry,Percent Home Owners,Percent Renters
+Alameda County,Asian American,1,Korean,0.537322769,0.462677231
+Alameda County,Asian American,2,Vietnamese,0.55231747,0.44768253
+Alameda County,Asian American,3,Filipino,0.6021089,0.3978911
+Alameda County,Asian American,4,Indian,0.684102669,0.315897331
+Alameda County,Asian American,5,Chinese,0.699918291,0.300081709
+Alameda County,Asian American,6,Taiwanese,0.801671172,0.198328828
+Alameda County,Asian American,0,Asian American (all),0.651622082,0.348377918
+Contra Costa County,Asian American,1,Filipino,0.750852928,0.249147072
+Contra Costa County,Asian American,2,Indian,0.76391166,0.23608834
+Contra Costa County,Asian American,3,Korean,0.79386775,0.20613225
+Contra Costa County,Asian American,4,Chinese,0.834508503,0.165491497
+Contra Costa County,Asian American,0,Asian American (all),0.765336255,0.234663745
+Marin County,Asian American,0,Asian American (all),0.794860234,0.205139766
+Napa County,Asian American,0,Asian American (all),0.794860234,0.205139766
+San Francisco County,Asian American,1,Indian,0.365889213,0.634110787
+San Francisco County,Asian American,2,Vietnamese,0.368937999,0.631062001
+San Francisco County,Asian American,3,Korean,0.39349294,0.60650706
+San Francisco County,Asian American,4,Filipino,0.481105067,0.518894933
+San Francisco County,Asian American,5,Chinese,0.52964672,0.47035328
+San Francisco County,Asian American,0,Asian American (all),0.473711052,0.526288948
+San Mateo County,Asian American,1,Korean,0.424684159,0.575315841
+San Mateo County,Asian American,2,Indian,0.511076198,0.488923802
+San Mateo County,Asian American,3,Filipino,0.572230131,0.427769869
+San Mateo County,Asian American,4,Taiwanese,0.676607025,0.323392975
+San Mateo County,Asian American,5,Chinese,0.73748556,0.26251444
+San Mateo County,Asian American,0,Asian American (all),0.624192862,0.375807138
+Santa Clara County,Asian American,1,Japanese,0.372420998,0.627579002
+Santa Clara County,Asian American,2,Korean,0.473573133,0.526426867
+Santa Clara County,Asian American,3,Indian,0.516301499,0.483698501
+Santa Clara County,Asian American,4,Filipino,0.575859236,0.424140764
+Santa Clara County,Asian American,5,Vietnamese,0.653397176,0.346602824
+Santa Clara County,Asian American,6,Chinese,0.683172679,0.316827321
+Santa Clara County,Asian American,7,Taiwanese,0.756323615,0.243676385
+Santa Clara County,Asian American,0,Asian American (all),0.596526218,0.403473782
+Solano County,Asian American,1,Filipino,0.733926702,0.266073298
+Solano County,Asian American,0,Asian American (all),0.717238084,0.282761916
+Sonoma County,Asian American,0,Asian American (all),0.65620571,0.34379429
+Bay Area,Asian American,1,Nepali,0.423266389,0.576733611
+Bay Area,Asian American,2,Japanese,0.48092853,0.51907147
+Bay Area,Asian American,3,Cambodian,0.483642097,0.516357903
+Bay Area,Asian American,4,Pakistani,0.491356518,0.508643482
+Bay Area,Asian American,5,Laotian,0.506053269,0.493946731
+Bay Area,Asian American,6,Korean,0.513917422,0.486082578
+Bay Area,Asian American,7,Indian,0.585813293,0.414186707
+Bay Area,Asian American,8,Vietnamese,0.620981034,0.379018966
+Bay Area,Asian American,9,Filipino,0.624465016,0.375534984
+Bay Area,Asian American,10,Chinese,0.670202688,0.329797312
+Bay Area,Asian American,11,Hong Kongers,0.676001556,0.323998444
+Bay Area,Asian American,12,Taiwanese,0.756969853,0.243030147
+Bay Area,Asian American,0,Asian American (all),0.616416689,0.383583311
+Alameda County,Black,1,Sub-Saharan African (all),0.248352074,0.751647926
+Alameda County,Black,0,Black (all),0.257331471,0.742668529
+Santa Clara County,Black,1,Sub-Saharan African (all),0.223541048,0.776458952
+Santa Clara County,Black,0,Black (all),0.249104859,0.750895141
+Bay Area,Black,1,"Ethiopian/
+Eritrean",0.225024015,0.774975985
+Bay Area,Black,2,"Other Sub-
+Saharan African",0.271867612,0.728132388
+Bay Area,Black,3,Sub-Saharan African (all),0.286520376,0.713479624
+Bay Area,Black,4,"African American/
+Other Black",0.336512984,0.663487016
+Bay Area,Black,0,Black (all),0.312766638,0.687233362
+Alameda County,Latino,1,Guatemalan,0.265976872,0.734023128
+Alameda County,Latino,2,Salvadoran,0.335140998,0.664859002
+Alameda County,Latino,3,Mexican,0.352284365,0.647715635
+Alameda County,Latino,0,Latino (all),0.362524683,0.637475317
+Contra Costa County,Latino,1,Mexican,0.449830938,0.550169062
+Contra Costa County,Latino,2,Salvadoran,0.537369705,0.462630295
+Contra Costa County,Latino,0,Latino (all),0.491045313,0.508954687
+Marin County,Latino,0,Latino (all),0.165353261,0.834646739
+Napa County,Latino,1,Mexican,0.419839875,0.580160125
+Napa County,Latino,0,Latino (all),0.466174497,0.533825503
+San Francisco County,Latino,1,Mexican,0.199068123,0.800931877
+San Francisco County,Latino,0,Latino (all),0.221244219,0.778755781
+San Mateo County,Latino,1,Salvadoran,0.260511129,0.739488871
+San Mateo County,Latino,2,Mexican,0.39915597,0.60084403
+San Mateo County,Latino,0,Latino (all),0.365055867,0.634944133
+Santa Clara County,Latino,1,Mexican,0.309562441,0.690437559
+Santa Clara County,Latino,0,Latino (all),0.315849657,0.684150343
+Solano County,Latino,1,Mexican,0.474171584,0.525828416
+Solano County,Latino,0,Latino (all),0.501584923,0.498415077
+Sonoma County,Latino,1,Mexican,0.360528417,0.639471583
+Sonoma County,Latino,0,Latino (all),0.373965158,0.626034842
+Bay Area,Latino,1,Guatemalan,0.165022338,0.834977662
+Bay Area,Latino,2,Colombian,0.177058824,0.822941176
+Bay Area,Latino,3,Nicaraguan,0.329752954,0.670247046
+Bay Area,Latino,4,Peruvian,0.348081359,0.651918641
+Bay Area,Latino,5,Salvadoran,0.359317905,0.640682095
+Bay Area,Latino,6,Mexican,0.364739835,0.635260165
+Bay Area,Latino,0,Latino (all),0.370536692,0.629463308
+Alameda County,Middle Eastern/North African,1,Iranian,0.624296435,0.375703565
+Alameda County,Middle Eastern/North African,1,Middle Eastern/North African (all),0.430895731,0.569104269
+Contra Costa County,Middle Eastern/North African,1,Iranian,0.549790525,0.450209475
+Contra Costa County,Middle Eastern/North African,1,Middle Eastern/North African (all),0.506860776,0.493139224
+Marin County,Middle Eastern/North African,1,#N/A,#N/A,#N/A
+Marin County,Middle Eastern/North African,2,#N/A,#N/A,#N/A
+Marin County,Middle Eastern/North African,3,#N/A,#N/A,#N/A
+Marin County,Middle Eastern/North African,4,#N/A,#N/A,#N/A
+Marin County,Middle Eastern/North African,5,#N/A,#N/A,#N/A
+Marin County,Middle Eastern/North African,6,#N/A,#N/A,#N/A
+Marin County,Middle Eastern/North African,7,#N/A,#N/A,#N/A
+Marin County,Middle Eastern/North African,8,#N/A,#N/A,#N/A
+Marin County,Middle Eastern/North African,9,#N/A,#N/A,#N/A
+Marin County,Middle Eastern/North African,1,Middle Eastern/North African (all),#NULL!,#NULL!
+Napa County,Middle Eastern/North African,1,#N/A,#N/A,#N/A
+Napa County,Middle Eastern/North African,2,#N/A,#N/A,#N/A
+Napa County,Middle Eastern/North African,3,#N/A,#N/A,#N/A
+Napa County,Middle Eastern/North African,4,#N/A,#N/A,#N/A
+Napa County,Middle Eastern/North African,5,#N/A,#N/A,#N/A
+Napa County,Middle Eastern/North African,6,#N/A,#N/A,#N/A
+Napa County,Middle Eastern/North African,7,#N/A,#N/A,#N/A
+Napa County,Middle Eastern/North African,8,#N/A,#N/A,#N/A
+Napa County,Middle Eastern/North African,9,#N/A,#N/A,#N/A
+Napa County,Middle Eastern/North African,1,Middle Eastern/North African (all),#N/A,#N/A
+San Francisco County,Middle Eastern/North African,1,#N/A,#N/A,#N/A
+San Francisco County,Middle Eastern/North African,2,#N/A,#N/A,#N/A
+San Francisco County,Middle Eastern/North African,3,#N/A,#N/A,#N/A
+San Francisco County,Middle Eastern/North African,4,#N/A,#N/A,#N/A
+San Francisco County,Middle Eastern/North African,5,#N/A,#N/A,#N/A
+San Francisco County,Middle Eastern/North African,6,#N/A,#N/A,#N/A
+San Francisco County,Middle Eastern/North African,7,#N/A,#N/A,#N/A
+San Francisco County,Middle Eastern/North African,8,#N/A,#N/A,#N/A
+San Francisco County,Middle Eastern/North African,9,#N/A,#N/A,#N/A
+San Francisco County,Middle Eastern/North African,1,Middle Eastern/North African (all),0.284560724,0.715439276
+San Mateo County,Middle Eastern/North African,1,#N/A,#N/A,#N/A
+San Mateo County,Middle Eastern/North African,2,#N/A,#N/A,#N/A
+San Mateo County,Middle Eastern/North African,3,#N/A,#N/A,#N/A
+San Mateo County,Middle Eastern/North African,4,#N/A,#N/A,#N/A
+San Mateo County,Middle Eastern/North African,5,#N/A,#N/A,#N/A
+San Mateo County,Middle Eastern/North African,6,#N/A,#N/A,#N/A
+San Mateo County,Middle Eastern/North African,7,#N/A,#N/A,#N/A
+San Mateo County,Middle Eastern/North African,8,#N/A,#N/A,#N/A
+San Mateo County,Middle Eastern/North African,9,#N/A,#N/A,#N/A
+San Mateo County,Middle Eastern/North African,1,Middle Eastern/North African (all),0.536468813,0.463531187
+Santa Clara County,Middle Eastern/North African,1,Other Middle Eastern/North African,0.515039334,0.484960666
+Santa Clara County,Middle Eastern/North African,2,Iranian,0.546359048,0.453640952
+Santa Clara County,Middle Eastern/North African,3,#N/A,#N/A,#N/A
+Santa Clara County,Middle Eastern/North African,4,#N/A,#N/A,#N/A
+Santa Clara County,Middle Eastern/North African,5,#N/A,#N/A,#N/A
+Santa Clara County,Middle Eastern/North African,6,#N/A,#N/A,#N/A
+Santa Clara County,Middle Eastern/North African,7,#N/A,#N/A,#N/A
+Santa Clara County,Middle Eastern/North African,8,#N/A,#N/A,#N/A
+Santa Clara County,Middle Eastern/North African,9,#N/A,#N/A,#N/A
+Santa Clara County,Middle Eastern/North African,1,Middle Eastern/North African (all),0.523806041,0.476193959
+Solano County,Middle Eastern/North African,1,#N/A,#N/A,#N/A
+Solano County,Middle Eastern/North African,2,#N/A,#N/A,#N/A
+Solano County,Middle Eastern/North African,3,#N/A,#N/A,#N/A
+Solano County,Middle Eastern/North African,4,#N/A,#N/A,#N/A
+Solano County,Middle Eastern/North African,5,#N/A,#N/A,#N/A
+Solano County,Middle Eastern/North African,6,#N/A,#N/A,#N/A
+Solano County,Middle Eastern/North African,7,#N/A,#N/A,#N/A
+Solano County,Middle Eastern/North African,8,#N/A,#N/A,#N/A
+Solano County,Middle Eastern/North African,9,#N/A,#N/A,#N/A
+Solano County,Middle Eastern/North African,1,Middle Eastern/North African (all),#NULL!,#NULL!
+Sonoma County,Middle Eastern/North African,1,#N/A,#N/A,#N/A
+Sonoma County,Middle Eastern/North African,2,#N/A,#N/A,#N/A
+Sonoma County,Middle Eastern/North African,3,#N/A,#N/A,#N/A
+Sonoma County,Middle Eastern/North African,4,#N/A,#N/A,#N/A
+Sonoma County,Middle Eastern/North African,5,#N/A,#N/A,#N/A
+Sonoma County,Middle Eastern/North African,6,#N/A,#N/A,#N/A
+Sonoma County,Middle Eastern/North African,7,#N/A,#N/A,#N/A
+Sonoma County,Middle Eastern/North African,8,#N/A,#N/A,#N/A
+Sonoma County,Middle Eastern/North African,9,#N/A,#N/A,#N/A
+Sonoma County,Middle Eastern/North African,0,0,0,0
+Sonoma County,Middle Eastern/North African,1,Middle Eastern/North African (all),#NULL!,#NULL!
+Bay Area,Middle Eastern/North African,1,Turkish,0.293193717,0.706806283
+Bay Area,Middle Eastern/North African,2,Other Middle Eastern/North African,0.3730241,0.6269759
+Bay Area,Middle Eastern/North African,3,Iranian,0.587517597,0.412482403
+Bay Area,Middle Eastern/North African,4,#N/A,#N/A,#N/A
+Bay Area,Middle Eastern/North African,5,#N/A,#N/A,#N/A
+Bay Area,Middle Eastern/North African,6,#N/A,#N/A,#N/A
+Bay Area,Middle Eastern/North African,7,#N/A,#N/A,#N/A
+Bay Area,Middle Eastern/North African,8,#N/A,#N/A,#N/A
+Bay Area,Middle Eastern/North African,9,#N/A,#N/A,#N/A
+Bay Area,Middle Eastern/North African,0,0,0,0
+Bay Area,Middle Eastern/North African,1,Middle Eastern/North African (all),0.490792427,0.509207573
+Alameda County,White,1,Western European (all),0.641460674,0.358539326
+Alameda County,White,2,Eastern European (all),0.508230453,0.491769547
+Alameda County,White,3,Other Western European,0.684210526,0.315789474
+Alameda County,White,4,Other White,0.493439038,0.506560962
+Alameda County,White,5,English,0.605678233,0.394321767
+Alameda County,White,6,#N/A,#N/A,#N/A
+Alameda County,White,7,#N/A,#N/A,#N/A
+Alameda County,White,8,#N/A,#N/A,#N/A
+Alameda County,White,9,#N/A,#N/A,#N/A
+Alameda County,White,10,#N/A,#N/A,#N/A
+Alameda County,White,11,#N/A,#N/A,#N/A
+Alameda County,White,12,#N/A,#N/A,#N/A
+Alameda County,White,13,#N/A,#N/A,#N/A
+Alameda County,White,14,#N/A,#N/A,#N/A
+Alameda County,White,15,#N/A,#N/A,#N/A
+Alameda County,White,16,#N/A,#N/A,#N/A
+Alameda County,White,17,#N/A,#N/A,#N/A
+Alameda County,White,18,#N/A,#N/A,#N/A
+Alameda County,White,19,#N/A,#N/A,#N/A
+Alameda County,White,20,#N/A,#N/A,#N/A
+Alameda County,White,21,#N/A,#N/A,#N/A
+Alameda County,White,22,#N/A,#N/A,#N/A
+Alameda County,White,23,#N/A,#N/A,#N/A
+Alameda County,White,24,#N/A,#N/A,#N/A
+Alameda County,White,25,#N/A,#N/A,#N/A
+Alameda County,White,26,#N/A,#N/A,#N/A
+Alameda County,White,27,#N/A,#N/A,#N/A
+Alameda County,White,0,0,0,0
+Alameda County,White,0,White (all),0.457394958,0
+Contra Costa County,White,1,Western European (all),0.806696237,0.193303763
+Contra Costa County,White,2,Eastern European (all),0.618968731,0.381031269
+Contra Costa County,White,3,Other White,0.678050204,0.321949796
+Contra Costa County,White,4,Other Western European,0.794199444,0.205800556
+Contra Costa County,White,5,#N/A,#N/A,#N/A
+Contra Costa County,White,6,#N/A,#N/A,#N/A
+Contra Costa County,White,7,#N/A,#N/A,#N/A
+Contra Costa County,White,8,#N/A,#N/A,#N/A
+Contra Costa County,White,9,#N/A,#N/A,#N/A
+Contra Costa County,White,10,#N/A,#N/A,#N/A
+Contra Costa County,White,11,#N/A,#N/A,#N/A
+Contra Costa County,White,12,#N/A,#N/A,#N/A
+Contra Costa County,White,13,#N/A,#N/A,#N/A
+Contra Costa County,White,14,#N/A,#N/A,#N/A
+Contra Costa County,White,15,#N/A,#N/A,#N/A
+Contra Costa County,White,16,#N/A,#N/A,#N/A
+Contra Costa County,White,17,#N/A,#N/A,#N/A
+Contra Costa County,White,18,#N/A,#N/A,#N/A
+Contra Costa County,White,19,#N/A,#N/A,#N/A
+Contra Costa County,White,20,#N/A,#N/A,#N/A
+Contra Costa County,White,21,#N/A,#N/A,#N/A
+Contra Costa County,White,22,#N/A,#N/A,#N/A
+Contra Costa County,White,23,#N/A,#N/A,#N/A
+Contra Costa County,White,24,#N/A,#N/A,#N/A
+Contra Costa County,White,25,#N/A,#N/A,#N/A
+Contra Costa County,White,26,#N/A,#N/A,#N/A
+Contra Costa County,White,27,#N/A,#N/A,#N/A
+Contra Costa County,White,0,0,0,0
+Contra Costa County,White,0,White (all),0.343067351,0
+Marin County,White,1,Western European (all),0.714369847,0.285630153
+Marin County,White,2,#N/A,#N/A,#N/A
+Marin County,White,3,#N/A,#N/A,#N/A
+Marin County,White,4,#N/A,#N/A,#N/A
+Marin County,White,5,#N/A,#N/A,#N/A
+Marin County,White,6,#N/A,#N/A,#N/A
+Marin County,White,7,#N/A,#N/A,#N/A
+Marin County,White,8,#N/A,#N/A,#N/A
+Marin County,White,9,#N/A,#N/A,#N/A
+Marin County,White,10,#N/A,#N/A,#N/A
+Marin County,White,11,#N/A,#N/A,#N/A
+Marin County,White,12,#N/A,#N/A,#N/A
+Marin County,White,13,#N/A,#N/A,#N/A
+Marin County,White,14,#N/A,#N/A,#N/A
+Marin County,White,15,#N/A,#N/A,#N/A
+Marin County,White,16,#N/A,#N/A,#N/A
+Marin County,White,17,#N/A,#N/A,#N/A
+Marin County,White,18,#N/A,#N/A,#N/A
+Marin County,White,19,#N/A,#N/A,#N/A
+Marin County,White,20,#N/A,#N/A,#N/A
+Marin County,White,21,#N/A,#N/A,#N/A
+Marin County,White,22,#N/A,#N/A,#N/A
+Marin County,White,23,#N/A,#N/A,#N/A
+Marin County,White,24,#N/A,#N/A,#N/A
+Marin County,White,25,#N/A,#N/A,#N/A
+Marin County,White,26,#N/A,#N/A,#N/A
+Marin County,White,27,#N/A,#N/A,#N/A
+Marin County,White,0,0,0,0
+Marin County,White,0,White (all),0.302075702,0
+Napa County,White,1,#N/A,#N/A,#N/A
+Napa County,White,2,#N/A,#N/A,#N/A
+Napa County,White,3,#N/A,#N/A,#N/A
+Napa County,White,4,#N/A,#N/A,#N/A
+Napa County,White,5,#N/A,#N/A,#N/A
+Napa County,White,6,#N/A,#N/A,#N/A
+Napa County,White,7,#N/A,#N/A,#N/A
+Napa County,White,8,#N/A,#N/A,#N/A
+Napa County,White,9,#N/A,#N/A,#N/A
+Napa County,White,10,#N/A,#N/A,#N/A
+Napa County,White,11,#N/A,#N/A,#N/A
+Napa County,White,12,#N/A,#N/A,#N/A
+Napa County,White,13,#N/A,#N/A,#N/A
+Napa County,White,14,#N/A,#N/A,#N/A
+Napa County,White,15,#N/A,#N/A,#N/A
+Napa County,White,16,#N/A,#N/A,#N/A
+Napa County,White,17,#N/A,#N/A,#N/A
+Napa County,White,18,#N/A,#N/A,#N/A
+Napa County,White,19,#N/A,#N/A,#N/A
+Napa County,White,20,#N/A,#N/A,#N/A
+Napa County,White,21,#N/A,#N/A,#N/A
+Napa County,White,22,#N/A,#N/A,#N/A
+Napa County,White,23,#N/A,#N/A,#N/A
+Napa County,White,24,#N/A,#N/A,#N/A
+Napa County,White,25,#N/A,#N/A,#N/A
+Napa County,White,26,#N/A,#N/A,#N/A
+Napa County,White,27,#N/A,#N/A,#N/A
+Napa County,White,0,0,0,0
+Napa County,White,0,White (all),0.267171444,0
+San Francisco County,White,1,Western European (all),0.456374108,0.543625892
+San Francisco County,White,2,Eastern European (all),0.296893367,0.703106633
+San Francisco County,White,3,Other White,0.365538063,0.634461937
+San Francisco County,White,4,English,0.504408353,0.495591647
+San Francisco County,White,5,French,0.433668801,0.566331199
+San Francisco County,White,6,Other Western European,0.411820782,0.588179218
+San Francisco County,White,7,#N/A,#N/A,#N/A
+San Francisco County,White,8,#N/A,#N/A,#N/A
+San Francisco County,White,9,#N/A,#N/A,#N/A
+San Francisco County,White,10,#N/A,#N/A,#N/A
+San Francisco County,White,11,#N/A,#N/A,#N/A
+San Francisco County,White,12,#N/A,#N/A,#N/A
+San Francisco County,White,13,#N/A,#N/A,#N/A
+San Francisco County,White,14,#N/A,#N/A,#N/A
+San Francisco County,White,15,#N/A,#N/A,#N/A
+San Francisco County,White,16,#N/A,#N/A,#N/A
+San Francisco County,White,17,#N/A,#N/A,#N/A
+San Francisco County,White,18,#N/A,#N/A,#N/A
+San Francisco County,White,19,#N/A,#N/A,#N/A
+San Francisco County,White,20,#N/A,#N/A,#N/A
+San Francisco County,White,21,#N/A,#N/A,#N/A
+San Francisco County,White,22,#N/A,#N/A,#N/A
+San Francisco County,White,23,#N/A,#N/A,#N/A
+San Francisco County,White,24,#N/A,#N/A,#N/A
+San Francisco County,White,25,#N/A,#N/A,#N/A
+San Francisco County,White,26,#N/A,#N/A,#N/A
+San Francisco County,White,27,#N/A,#N/A,#N/A
+San Francisco County,White,0,0,0,0
+San Francisco County,White,0,White (all),0.627588284,0
+San Mateo County,White,1,Western European (all),0.644177574,0.355822426
+San Mateo County,White,2,Eastern European (all),0.571122369,0.428877631
+San Mateo County,White,3,Other White,0.676313571,0.323686429
+San Mateo County,White,4,Other Western European,0.659308621,0.340691379
+San Mateo County,White,5,#N/A,#N/A,#N/A
+San Mateo County,White,6,#N/A,#N/A,#N/A
+San Mateo County,White,7,#N/A,#N/A,#N/A
+San Mateo County,White,8,#N/A,#N/A,#N/A
+San Mateo County,White,9,#N/A,#N/A,#N/A
+San Mateo County,White,10,#N/A,#N/A,#N/A
+San Mateo County,White,11,#N/A,#N/A,#N/A
+San Mateo County,White,12,#N/A,#N/A,#N/A
+San Mateo County,White,13,#N/A,#N/A,#N/A
+San Mateo County,White,14,#N/A,#N/A,#N/A
+San Mateo County,White,15,#N/A,#N/A,#N/A
+San Mateo County,White,16,#N/A,#N/A,#N/A
+San Mateo County,White,17,#N/A,#N/A,#N/A
+San Mateo County,White,18,#N/A,#N/A,#N/A
+San Mateo County,White,19,#N/A,#N/A,#N/A
+San Mateo County,White,20,#N/A,#N/A,#N/A
+San Mateo County,White,21,#N/A,#N/A,#N/A
+San Mateo County,White,22,#N/A,#N/A,#N/A
+San Mateo County,White,23,#N/A,#N/A,#N/A
+San Mateo County,White,24,#N/A,#N/A,#N/A
+San Mateo County,White,25,#N/A,#N/A,#N/A
+San Mateo County,White,26,#N/A,#N/A,#N/A
+San Mateo County,White,27,#N/A,#N/A,#N/A
+San Mateo County,White,0,0,0,0
+San Mateo County,White,0,White (all),0.391222114,0
+Santa Clara County,White,1,Western European (all),0.656302739,0.343697261
+Santa Clara County,White,2,Eastern European (all),0.446007954,0.553992046
+Santa Clara County,White,3,Other Western European,0.687176922,0.312823078
+Santa Clara County,White,4,Other White,0.596824455,0.403175545
+Santa Clara County,White,5,English,0.71650567,0.28349433
+Santa Clara County,White,6,German,0.681630972,0.318369028
+Santa Clara County,White,7,Russian,0.430615165,0.569384835
+Santa Clara County,White,8,Other Eastern European,0.518472906,0.481527094
+Santa Clara County,White,9,#N/A,#N/A,#N/A
+Santa Clara County,White,10,#N/A,#N/A,#N/A
+Santa Clara County,White,11,#N/A,#N/A,#N/A
+Santa Clara County,White,12,#N/A,#N/A,#N/A
+Santa Clara County,White,13,#N/A,#N/A,#N/A
+Santa Clara County,White,14,#N/A,#N/A,#N/A
+Santa Clara County,White,15,#N/A,#N/A,#N/A
+Santa Clara County,White,16,#N/A,#N/A,#N/A
+Santa Clara County,White,17,#N/A,#N/A,#N/A
+Santa Clara County,White,18,#N/A,#N/A,#N/A
+Santa Clara County,White,19,#N/A,#N/A,#N/A
+Santa Clara County,White,20,#N/A,#N/A,#N/A
+Santa Clara County,White,21,#N/A,#N/A,#N/A
+Santa Clara County,White,22,#N/A,#N/A,#N/A
+Santa Clara County,White,23,#N/A,#N/A,#N/A
+Santa Clara County,White,24,#N/A,#N/A,#N/A
+Santa Clara County,White,25,#N/A,#N/A,#N/A
+Santa Clara County,White,26,#N/A,#N/A,#N/A
+Santa Clara County,White,27,#N/A,#N/A,#N/A
+Santa Clara County,White,0,0,0,0
+Santa Clara County,White,0,White (all),0.436434652,0
+Solano County,White,1,#N/A,#N/A,#N/A
+Solano County,White,2,#N/A,#N/A,#N/A
+Solano County,White,3,#N/A,#N/A,#N/A
+Solano County,White,4,#N/A,#N/A,#N/A
+Solano County,White,5,#N/A,#N/A,#N/A
+Solano County,White,6,#N/A,#N/A,#N/A
+Solano County,White,7,#N/A,#N/A,#N/A
+Solano County,White,8,#N/A,#N/A,#N/A
+Solano County,White,9,#N/A,#N/A,#N/A
+Solano County,White,10,#N/A,#N/A,#N/A
+Solano County,White,11,#N/A,#N/A,#N/A
+Solano County,White,12,#N/A,#N/A,#N/A
+Solano County,White,13,#N/A,#N/A,#N/A
+Solano County,White,14,#N/A,#N/A,#N/A
+Solano County,White,15,#N/A,#N/A,#N/A
+Solano County,White,16,#N/A,#N/A,#N/A
+Solano County,White,17,#N/A,#N/A,#N/A
+Solano County,White,18,#N/A,#N/A,#N/A
+Solano County,White,19,#N/A,#N/A,#N/A
+Solano County,White,20,#N/A,#N/A,#N/A
+Solano County,White,21,#N/A,#N/A,#N/A
+Solano County,White,22,#N/A,#N/A,#N/A
+Solano County,White,23,#N/A,#N/A,#N/A
+Solano County,White,24,#N/A,#N/A,#N/A
+Solano County,White,25,#N/A,#N/A,#N/A
+Solano County,White,26,#N/A,#N/A,#N/A
+Solano County,White,27,#N/A,#N/A,#N/A
+Solano County,White,0,0,0,0
+Solano County,White,0,White (all),0.327099939,0
+Sonoma County,White,1,Western European (all),0.725226271,0.274773729
+Sonoma County,White,2,#N/A,#N/A,#N/A
+Sonoma County,White,3,#N/A,#N/A,#N/A
+Sonoma County,White,4,#N/A,#N/A,#N/A
+Sonoma County,White,5,#N/A,#N/A,#N/A
+Sonoma County,White,6,#N/A,#N/A,#N/A
+Sonoma County,White,7,#N/A,#N/A,#N/A
+Sonoma County,White,8,#N/A,#N/A,#N/A
+Sonoma County,White,9,#N/A,#N/A,#N/A
+Sonoma County,White,10,#N/A,#N/A,#N/A
+Sonoma County,White,11,#N/A,#N/A,#N/A
+Sonoma County,White,12,#N/A,#N/A,#N/A
+Sonoma County,White,13,#N/A,#N/A,#N/A
+Sonoma County,White,14,#N/A,#N/A,#N/A
+Sonoma County,White,15,#N/A,#N/A,#N/A
+Sonoma County,White,16,#N/A,#N/A,#N/A
+Sonoma County,White,17,#N/A,#N/A,#N/A
+Sonoma County,White,18,#N/A,#N/A,#N/A
+Sonoma County,White,19,#N/A,#N/A,#N/A
+Sonoma County,White,20,#N/A,#N/A,#N/A
+Sonoma County,White,21,#N/A,#N/A,#N/A
+Sonoma County,White,22,#N/A,#N/A,#N/A
+Sonoma County,White,23,#N/A,#N/A,#N/A
+Sonoma County,White,24,#N/A,#N/A,#N/A
+Sonoma County,White,25,#N/A,#N/A,#N/A
+Sonoma County,White,26,#N/A,#N/A,#N/A
+Sonoma County,White,27,#N/A,#N/A,#N/A
+Sonoma County,White,0,0,0,0
+Sonoma County,White,0,White (all),0.284467714,0
+Bay Area,White,1,Western European (all),0.644845253,0.355154747
+Bay Area,White,2,Eastern European (all),0.488509062,0.511490938
+Bay Area,White,3,Other White,0.573310894,0.426689106
+Bay Area,White,4,Other Western European,0.672777778,0.327222222
+Bay Area,White,5,English,0.696174178,0.303825822
+Bay Area,White,6,German,0.644111839,0.355888161
+Bay Area,White,7,Russian,0.454109983,0.545890017
+Bay Area,White,8,Irish,0.570979406,0.429020594
+Bay Area,White,9,Other Eastern European,0.480352304,0.519647696
+Bay Area,White,10,Italian,0.614881584,0.385118416
+Bay Area,White,11,French,0.516634343,0.483365657
+Bay Area,White,12,North American (all),0.551851231,0.448148769
+Bay Area,White,13,Ukrainian,0.417806041,0.582193959
+Bay Area,White,14,Canadian,0.55894627,0.44105373
+Bay Area,White,15,Polish,0.577849986,0.422150014
+Bay Area,White,16,Scottish,0.797215777,0.202784223
+Bay Area,White,17,Other North American,0.53911007,0.46088993
+Bay Area,White,18,Romanian,0.570666667,0.429333333
+Bay Area,White,19,#N/A,#N/A,#N/A
+Bay Area,White,20,#N/A,#N/A,#N/A
+Bay Area,White,21,#N/A,#N/A,#N/A
+Bay Area,White,22,#N/A,#N/A,#N/A
+Bay Area,White,23,#N/A,#N/A,#N/A
+Bay Area,White,24,#N/A,#N/A,#N/A
+Bay Area,White,25,#N/A,#N/A,#N/A
+Bay Area,White,26,#N/A,#N/A,#N/A
+Bay Area,White,27,#N/A,#N/A,#N/A
+Bay Area,White,0,0,0,0
+Bay Area,White,0,White (all),0.435019683,0
