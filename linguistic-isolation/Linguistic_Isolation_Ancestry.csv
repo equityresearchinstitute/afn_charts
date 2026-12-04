@@ -1,0 +1,162 @@
+﻿Geography,Population,RANK,Ancestry,Percent Linguistically Isolated
+Alameda County,Asian American,1,Chinese,0.393580016
+Alameda County,Asian American,2,Vietnamese,0.349403193
+Alameda County,Asian American,3,Korean,0.346747289
+Alameda County,Asian American,4,Taiwanese,0.233718358
+Alameda County,Asian American,5,Filipino,0.089181461
+Alameda County,Asian American,6,Indian,0.047133562
+Alameda County,Asian American,0,Asian American (all),0.215724288
+Contra Costa County,Asian American,1,Chinese,0.329240979
+Contra Costa County,Asian American,2,Korean,0.274104174
+Contra Costa County,Asian American,3,Filipino,0.086214846
+Contra Costa County,Asian American,4,Indian,0.034718874
+Contra Costa County,Asian American,0,Asian American (all),0.186282339
+Marin County,Asian American,0,Asian American (all),0.142921551
+Napa County,Asian American,0,Asian American (all),0.142921551
+San Francisco County,Asian American,1,Chinese,0.449488935
+San Francisco County,Asian American,2,Vietnamese,0.391037446
+San Francisco County,Asian American,3,Korean,0.298649478
+San Francisco County,Asian American,4,Filipino,0.095333524
+San Francisco County,Asian American,5,Indian,0.032944606
+San Francisco County,Asian American,0,Asian American (all),0.345307544
+San Mateo County,Asian American,1,Chinese,0.301309203
+San Mateo County,Asian American,2,Taiwanese,0.229953612
+San Mateo County,Asian American,3,Korean,0.195335277
+San Mateo County,Asian American,4,Filipino,0.093124529
+San Mateo County,Asian American,5,Indian,0.017596229
+San Mateo County,Asian American,0,Asian American (all),0.197349748
+Santa Clara County,Asian American,1,Japanese,0.445808305
+Santa Clara County,Asian American,2,Vietnamese,0.366874039
+Santa Clara County,Asian American,3,Taiwanese,0.322938791
+Santa Clara County,Asian American,4,Korean,0.310148651
+Santa Clara County,Asian American,5,Chinese,0.291169577
+Santa Clara County,Asian American,6,Filipino,0.088114474
+Santa Clara County,Asian American,7,Indian,0.046248733
+Santa Clara County,Asian American,0,Asian American (all),0.207521191
+Solano County,Asian American,1,Chinese,0.393580016
+Solano County,Asian American,2,Korean,0.274104174
+Solano County,Asian American,3,Korean,0.346747289
+Solano County,Asian American,4,Taiwanese,0.233718358
+Solano County,Asian American,5,Filipino,0.089181461
+Solano County,Asian American,6,Filipino,0.088114474
+Solano County,Asian American,7,Indian,0.046248733
+Solano County,Asian American,0,Asian American (all),0.179249791
+Sonoma County,Asian American,0,Asian American (all),0.245596275
+Bay Area,Asian American,1,Vietnamese,0.361283283
+Bay Area,Asian American,2,Chinese,0.358388028
+Bay Area,Asian American,3,Japanese,0.352244269
+Bay Area,Asian American,4,Korean,0.305901309
+Bay Area,Asian American,5,Hong Kongers,0.30571762
+Bay Area,Asian American,6,Taiwanese,0.287090956
+Bay Area,Asian American,7,Cambodian,0.268427276
+Bay Area,Asian American,8,Laotian,0.21598063
+Bay Area,Asian American,9,Nepali,0.178476696
+Bay Area,Asian American,10,Filipino,0.095989499
+Bay Area,Asian American,11,Indian,0.043375091
+Bay Area,Asian American,12,Pakistani,0.032946919
+Bay Area,Asian American,0,Asian American (all),0.224900712
+Alameda County,Black,1,Sub-Saharan African (all),0.196006204
+Alameda County,Black,0,Black (all),0.151072743
+Santa Clara County,Black,1,Sub-Saharan African (all),0.146060007
+Santa Clara County,Black,0,Black (all),0.127109974
+Solano County,Black,1,Sub-Saharan African (all),0.196006204
+Sonoma County,Black,1,Sub-Saharan African (all),0.196006204
+Bay Area,Black,1,Sub-Saharan African (all),0.196006204
+Bay Area,Black,0,Black (all),0.114387799
+Alameda County,Latino,1,Salvadoran,0.353579176
+Alameda County,Latino,2,Guatemalan,0.312842362
+Alameda County,Latino,3,Mexican,0.283439596
+Alameda County,Latino,0,Latino (all),0.26049385
+Contra Costa County,Latino,1,Mexican,0.260693153
+Contra Costa County,Latino,2,Salvadoran,0.260146374
+Contra Costa County,Latino,0,Latino (all),0.237164199
+Marin County,Latino,0,Latino (all),0.332201087
+Napa County,Latino,1,Mexican,0.322788518
+Napa County,Latino,0,Latino (all),0.266577181
+San Francisco County,Latino,1,Mexican,0.291452442
+San Francisco County,Latino,0,Latino (all),0.282609777
+San Mateo County,Latino,1,Mexican,0.235185511
+San Mateo County,Latino,0,Latino (all),0.250995735
+Santa Clara County,Latino,1,Mexican,0.23503088
+Santa Clara County,Latino,0,Latino (all),0.237579132
+Solano County,Latino,1,Mexican,0.236495688
+Solano County,Latino,0,Latino (all),0.233185407
+Sonoma County,Latino,1,Mexican,0.368149815
+Sonoma County,Latino,0,Latino (all),0.312509523
+Bay Area,Latino,1,Guatemalan,0.426191363
+Bay Area,Latino,2,Colombian,0.387647059
+Bay Area,Latino,3,Salvadoran,0.319224523
+Bay Area,Latino,4,Nicaraguan,0.316219119
+Bay Area,Latino,5,Mexican,0.267832385
+Bay Area,Latino,0,Latino (all),0.256187648
+Alameda County,Middle Eastern/North African,1,Iranian,0.116322702
+Alameda County,Middle Eastern/North African,1,Middle Eastern/North African (all),0.16969909
+Contra Costa County,Middle Eastern/North African,1,Iranian,0.264582662
+Contra Costa County,Middle Eastern/North African,1,Middle Eastern/North African (all),0.280957162
+Marin County,Middle Eastern/North African,1,Middle Eastern/North African (all),
+Napa County,Middle Eastern/North African,1,Middle Eastern/North African (all),
+San Francisco County,Middle Eastern/North African,1,Middle Eastern/North African (all),0.19121447
+San Mateo County,Middle Eastern/North African,1,Iranian,0.116322702
+San Mateo County,Middle Eastern/North African,1,Middle Eastern/North African (all),0.214034205
+Santa Clara County,Middle Eastern/North African,1,Iranian,0.116322702
+Santa Clara County,Middle Eastern/North African,1,Middle Eastern/North African (all),0.161924962
+Solano County,Middle Eastern/North African,1,Iranian,0.116322702
+Solano County,Middle Eastern/North African,1,Middle Eastern/North African (all),
+Sonoma County,Middle Eastern/North African,1,Iranian,0.116322702
+Sonoma County,Middle Eastern/North African,1,Middle Eastern/North African (all),
+Bay Area,Middle Eastern/North African,1,Iranian,0.116322702
+Bay Area,Middle Eastern/North African,1,Middle Eastern/North African (all),0.191920354
+Alameda County,White,1,Eastern European (all),0.166049383
+Alameda County,White,2,Other White,0.095954073
+Alameda County,White,3,Other Western European,0.083386176
+Alameda County,White,4,Western European (all),0.045617978
+Alameda County,White,0,White (all),0.107394958
+Contra Costa County,White,1,Other White,0.189433742
+Contra Costa County,White,2,Eastern European (all),0.161109961
+Contra Costa County,White,3,Other Western European,0.071116408
+Contra Costa County,White,4,Western European (all),0.05766204
+Contra Costa County,White,0,White (all),0.163313502
+Marin County,White,1,Western European (all),0.060266981
+Marin County,White,0,White (all),0.084737485
+Napa County,White,0,White (all),0.08815576
+San Francisco County,White,1,Eastern European (all),0.258942065
+San Francisco County,White,2,Other White,0.174681906
+San Francisco County,White,3,French,0.02378774
+San Francisco County,White,4,Western European (all),0.016418809
+San Francisco County,White,5,Other Western European,0.010486177
+San Francisco County,White,0,White (all),0.118590468
+San Mateo County,White,1,Eastern European (all),0.185113016
+San Mateo County,White,2,Other Western European,0.067471887
+San Mateo County,White,3,Other White,0.053104805
+San Mateo County,White,4,Western European (all),0.04884631
+San Mateo County,White,0,White (all),0.114064016
+Santa Clara County,White,1,Russian,0.220028612
+Santa Clara County,White,2,Eastern European (all),0.200367085
+Santa Clara County,White,3,Other Eastern European,0.19909688
+Santa Clara County,White,4,Other White,0.145718949
+Santa Clara County,White,5,Other Western European,0.075871269
+Santa Clara County,White,6,Western European (all),0.051668181
+Santa Clara County,White,7,German,0.03830313
+Santa Clara County,White,0,White (all),0.127937337
+Solano County,White,0,White (all),0.102084611
+Sonoma County,White,1,Western European (all),0.029705268
+Sonoma County,White,0,White (all),0.052210588
+Bay Area,White,1,Ukrainian,0.244038156
+Bay Area,White,2,Russian,0.228492048
+Bay Area,White,3,Other Eastern European,0.206910569
+Bay Area,White,4,Eastern European (all),0.196454051
+Bay Area,White,5,Other White,0.128684016
+Bay Area,White,6,Polish,0.105875982
+Bay Area,White,7,Romanian,0.105066667
+Bay Area,White,8,Other North American,0.083372365
+Bay Area,White,9,Italian,0.082184517
+Bay Area,White,10,Other Western European,0.071060606
+Bay Area,White,11,French,0.053707295
+Bay Area,White,12,Scottish,0.045475638
+Bay Area,White,13,Western European (all),0.044328092
+Bay Area,White,14,German,0.041159963
+Bay Area,White,15,North American (all),0.032501256
+Bay Area,White,16,Canadian,0.004173187
+Bay Area,White,17,Irish,0.001729288
+Bay Area,White,18,English,0.000985575
+Bay Area,White,0,White (all),0.1199723

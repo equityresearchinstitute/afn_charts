@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Percent Linguistically Isolated Immigrant Households by Ancestry, 2024</title>
+
+  <style>
+
+
+    body {
+        font-family: Barlow, sans-serif;
+        font-size: 1.2rem;
+        color: #222;
+        margin: 0;
+        padding: 16px;
+    }
+
+    main {
+        max-width: none;
+        margin: auto;
+        border-top: 3px solid #000;
+        padding-top: 1rem;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+        margin-bottom: 8px;
+        font-weight: 700;
+    }
+
+    .filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem 2rem;
+        margin: 1rem 0;
+    }
+    .filters label {
+      display: flex;
+      flex-direction: row;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      max-width: 100%;
+      min-width: 0%;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+    .filters select {
+        font-family: inherit;
+        font-size: inherit;
+        font-weight: inherit;
+        color: #333333;
+        flex-shrink: 0;
+
+        background-color: transparent;
+        border: none;
+        border-bottom: 1px solid #BBBBBB;
+        border-radius: 0;
+
+        padding: 0.25rem 1.75rem 0.25rem 0.25rem;
+        width: 18rem;
+        max-width: 100%;
+        cursor: pointer;
+    }
+    #population {
+      width: 25rem;
+      max-width: 100%;
+    }
+
+    .filters select:focus-visible {
+      outline: 2px solid #176B78;
+      outline-offset: 3px;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 0.75rem;
+      margin: 0 0 1.25rem;
+      font-size: 1rem;
+      font-weight: 400;
+      color: #555555;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .swatch {
+      display: inline-block;
+      flex-shrink: 0;
+      width: 0.65rem;
+      height: 1rem;
+      margin: 0;
+      border-radius: 0.15rem;
+    }
+
+    .swatch.homeowners {
+      background-color: rgb(178, 184, 190);
+    }
+
+    .swatch.renters {
+      background-color: #F68A33;
+    }
+    .tooltip {
+        position: fixed;
+        z-index: 1000;
+        pointer-events: none;
+        max-width: min(260px, calc(100vw - 24px));
+        box-sizing: border-box;
+        padding: 12px 16px;
+        background: #222;
+        color: white;
+        border-radius: 6px;
+        font-size: 14px;
+        line-height: 1.5;
+        box-shadow: 0 3px 12px rgb(0 0 0 / 20%);
+        white-space: pre-line;
+        }
+
+    .source {
+        font-size:1rem;
+        line-height: 1.5;
+        color: #555;
+        margin-top: 20px;
+    }
+
+    .swatch {
+        display: inline-block;
+        width: 12px;
+        height: 12px;
+        margin-right: 6px;
+    }
+
+    * { 
+      box-sizing: border-box;
+    }
+
+    #chart {
+      width: 100%;
+        overflow-x: auto;
+    }
+
+    svg {
+        display: block;
+        font-family: inherit;
+    }
+
+    
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Percent Linguistically Isolated Immigrant Households by Ancestry, 2024</h1>
+
+    <div class="filters">
+      <label>
+        Select a geography here:
+        <select id="geography"></select>
+      </label>
+
+      <label>
+        Select race/ethnicity here:
+        <select id="population"></select>
+      </label>
+    </div>
+    <p id="status" role="status">Loading data…</p>
+    <div id="chart"></div>
+    <p class="source">
+        Source: IPUMS USA. Note: Universe includes all households. A household is considered linguistically isolated when no member age 14 years or older speaks only English or speaks English at least “very well.” Ancestry and nativity is based on the householder. Data represent a 2020-2024 average.
+    </p>
+  </main>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="chart.js"></script>
+</body>
+</html>
