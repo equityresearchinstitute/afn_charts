@@ -1,0 +1,286 @@
+﻿Geography,Population,Ancestry,Total
+Alameda County,Asian American,Japanese,10167
+Alameda County,Asian American,Laotian,2510
+Alameda County,Asian American,Cambodian,3173
+Alameda County,Asian American,Pakistani,5270
+Alameda County,Asian American,Korean,16857
+Alameda County,Asian American,Taiwanese,12616
+Alameda County,Asian American,Filipino,67876
+Alameda County,Asian American,Vietnamese,24301
+Alameda County,Asian American,Chinese,143338
+Alameda County,Asian American,Indian,120372
+Contra Costa County,Asian American,Japanese,6807
+Contra Costa County,Asian American,Filipino,44007
+Contra Costa County,Asian American,Chinese,41329
+Contra Costa County,Asian American,Vietnamese,7502
+Contra Costa County,Asian American,Indian,34923
+Contra Costa County,Asian American,Taiwanese,4959
+Contra Costa County,Asian American,Pakistani,4660
+Contra Costa County,Asian American,Korean,8182
+Marin County,Asian American,Chinese,3757
+Napa County,Asian American,Filipino,5207
+San Francisco County,Asian American,Japanese,6966
+San Francisco County,Asian American,Taiwanese,5384
+San Francisco County,Asian American,Filipino,26818
+San Francisco County,Asian American,Indian,18979
+San Francisco County,Asian American,Korean,9280
+San Francisco County,Asian American,Chinese,134411
+San Francisco County,Asian American,Vietnamese,10689
+San Mateo County,Asian American,Japanese,8009
+San Mateo County,Asian American,Vietnamese,4182
+San Mateo County,Asian American,Chinese,79132
+San Mateo County,Asian American,Taiwanese,4785
+San Mateo County,Asian American,Filipino,50482
+San Mateo County,Asian American,Korean,6709
+San Mateo County,Asian American,Indian,17755
+Santa Clara County,Asian American,Japanese,20809
+Santa Clara County,Asian American,Cambodian,3804
+Santa Clara County,Asian American,Pakistani,5091
+Santa Clara County,Asian American,Filipino,61324
+Santa Clara County,Asian American,Taiwanese,31230
+Santa Clara County,Asian American,Vietnamese,107310
+Santa Clara County,Asian American,Chinese,171889
+Santa Clara County,Asian American,Korean,31765
+Santa Clara County,Asian American,Indian,159266
+Solano County,Asian American,Filipino,38060
+Solano County,Asian American,Chinese,5070
+Sonoma County,Asian American,Chinese,3327
+Sonoma County,Asian American,Filipino,2933
+Bay Area,Asian American,Japanese,56500.86482
+Bay Area,Asian American,Cambodian,10414.89674
+Bay Area,Asian American,Laotian,9096.783248
+Bay Area,Asian American,Filipino,298838.7305
+Bay Area,Asian American,Pakistani,17662.52077
+Bay Area,Asian American,Taiwanese,59755.14502
+Bay Area,Asian American,Chinese,583261.2197
+Bay Area,Asian American,Vietnamese,160738.8399
+Bay Area,Asian American,Korean,76259.56607
+Bay Area,Asian American,Indian,359533.9565
+Bay Area,Asian American,Indonesian,5038.433817
+Bay Area,Asian American,Thai,8333.717547
+Bay Area,Asian American,Hong Kongers,6056.521476
+Bay Area,Asian American,Nepali,8700.749149
+Bay Area,Asian American,Burmese,5929.510541
+Alameda County,Black,"African American/
+Other Black",133645
+Alameda County,Black,"Other Sub-
+Saharan African",6260
+Alameda County,Black,Sub-Saharan African (all),17735
+Contra Costa County,Black,"African American/
+Other Black",79800
+Contra Costa County,Black,Sub-Saharan African (all),10439
+San Francisco County,Black,Sub-Saharan African (all),5770
+Santa Clara County,Black,"African American/
+Other Black",30544
+Santa Clara County,Black,Sub-Saharan African (all),10770
+Santa Clara County,Black,"Ethiopian/
+Eritrean",4042
+Santa Clara County,Black,"Other Sub-
+Saharan African",4291
+Bay Area,Black,"African American/
+Other Black",350902.2133
+Bay Area,Black,"Other Sub-
+Saharan African",24843.13903
+Bay Area,Black,Sub-Saharan African (all),53636.6182
+Bay Area,Black,Nigerian,10760.92653
+Bay Area,Black,"Caribbean/
+West Indian (all)",7288.627563
+Bay Area,Black,Jamaican,3555.306118
+Bay Area,Black,"Ethiopian/
+Eritrean",12883.10926
+Alameda County,Latino,Other Latino,148400
+Alameda County,Latino,Mexican,182556
+Alameda County,Latino,Nicaraguan,3866
+Alameda County,Latino,Peruvian,3564
+Alameda County,Latino,South American (all),10377
+Alameda County,Latino,Salvadoran,14557
+Alameda County,Latino,Central American (all),38419
+Alameda County,Latino,Guatemalan,15067
+Contra Costa County,Latino,Other Latino,126736
+Contra Costa County,Latino,Mexican,145111
+Contra Costa County,Latino,Nicaraguan,4873
+Contra Costa County,Latino,Peruvian,4608
+Contra Costa County,Latino,South American (all),9595
+Contra Costa County,Latino,Salvadoran,19864
+Contra Costa County,Latino,Central American (all),35615
+Contra Costa County,Latino,Guatemalan,7161
+Marin County,Latino,Other Latino,23565
+Marin County,Latino,Mexican,12492
+Marin County,Latino,Guatemalan,7982
+Marin County,Latino,Central American (all),10961
+Napa County,Latino,Other Latino,19807
+Napa County,Latino,Mexican,27395
+San Francisco County,Latino,Other Latino,62710
+San Francisco County,Latino,Mexican,40496
+San Francisco County,Latino,South American (all),6755
+San Francisco County,Latino,Guatemalan,3823
+San Francisco County,Latino,Salvadoran,9719
+San Francisco County,Latino,Central American (all),20132
+San Francisco County,Latino,Nicaraguan,3497
+San Mateo County,Latino,Other Latino,76144
+San Mateo County,Latino,Mexican,69506
+San Mateo County,Latino,Nicaraguan,5017
+San Mateo County,Latino,Guatemalan,8168
+San Mateo County,Latino,Peruvian,3563
+San Mateo County,Latino,Central American (all),27522
+San Mateo County,Latino,Salvadoran,12658
+San Mateo County,Latino,South American (all),8709
+Santa Clara County,Latino,Other Latino,160393
+Santa Clara County,Latino,Mexican,269105
+Santa Clara County,Latino,Salvadoran,11076
+Santa Clara County,Latino,Nicaraguan,4051
+Santa Clara County,Latino,Central American (all),24419
+Santa Clara County,Latino,Peruvian,3757
+Santa Clara County,Latino,South American (all),16001
+Solano County,Latino,Other Latino,52201
+Solano County,Latino,Mexican,68607
+Solano County,Latino,Salvadoran,4436
+Solano County,Latino,Central American (all),8475
+Sonoma County,Latino,Other Latino,55955
+Sonoma County,Latino,Mexican,80972
+Sonoma County,Latino,Salvadoran,3027
+Sonoma County,Latino,Central American (all),5221
+Bay Area,Latino,Caribbean (all),30486.62495
+Bay Area,Latino,Other Latino,725973.5075
+Bay Area,Latino,Cuban,6611.569267
+Bay Area,Latino,Mexican,896317.1744
+Bay Area,Latino,Ecuadorian,2645.227758
+Bay Area,Latino,Argentinean,3046.262288
+Bay Area,Latino,Nicaraguan,23729.04311
+Bay Area,Latino,Chilean,3694.318087
+Bay Area,Latino,Salvadoran,78025.71814
+Bay Area,Latino,Peruvian,19871.71099
+Bay Area,Latino,Central American (all),171560.7717
+Bay Area,Latino,South American (all),57789.97581
+Bay Area,Latino,Guatemalan,50783.37253
+Bay Area,Latino,Other South American,4030.347019
+Bay Area,Latino,Honduran,13276.1431
+Bay Area,Latino,Colombian,18620.60326
+Alameda County,Middle Eastern/North African,Other Middle Eastern/North African,6578
+Alameda County,Middle Eastern/North African,Iranian,6008
+Contra Costa County,Middle Eastern/North African,Other Middle Eastern/North African,6691
+Contra Costa County,Middle Eastern/North African,Iranian,7792
+San Francisco County,Middle Eastern/North African,Other Middle Eastern/North African,3396
+San Mateo County,Middle Eastern/North African,Other Middle Eastern/North African,3752
+San Mateo County,Middle Eastern/North African,Iranian,3998
+Santa Clara County,Middle Eastern/North African,Egyptian,2747
+Santa Clara County,Middle Eastern/North African,Other Middle Eastern/North African,7293
+Santa Clara County,Middle Eastern/North African,Turkish,4483
+Santa Clara County,Middle Eastern/North African,Iranian,17686
+Bay Area,Middle Eastern/North African,Lebanese,7003.603022
+Bay Area,Middle Eastern/North African,Armenian,9435.812439
+Bay Area,Middle Eastern/North African,Other Middle Eastern/North African,30484.62478
+Bay Area,Middle Eastern/North African,Arab,6046.520615
+Bay Area,Middle Eastern/North African,Egyptian,7120.613096
+Alameda County,White,Irish,45751
+Alameda County,White,North American (all),37228
+Alameda County,White,German,50744
+Alameda County,White,Italian,28585
+Alameda County,White,Western European (all),247238
+Alameda County,White,English,46644
+Alameda County,White,Other White,109048
+Alameda County,White,Other Western European,45277
+Alameda County,White,Polish,10286
+Alameda County,White,French,9152
+Alameda County,White,Eastern European (all),38135
+Alameda County,White,Other Eastern European,8959
+Alameda County,White,Canadian,2568
+Alameda County,White,Russian,7698
+Alameda County,White,Ukrainian,4220
+Contra Costa County,White,Irish,44568
+Contra Costa County,White,Italian,32828
+Contra Costa County,White,German,50590
+Contra Costa County,White,North American (all),34213
+Contra Costa County,White,Western European (all),248458
+Contra Costa County,White,English,53835
+Contra Costa County,White,Other White,106988
+Contra Costa County,White,Other Western European,39774
+Contra Costa County,White,French,7310
+Contra Costa County,White,Polish,9105
+Contra Costa County,White,Other Eastern European,7127
+Contra Costa County,White,Eastern European (all),32593
+Contra Costa County,White,Russian,7267
+Contra Costa County,White,Ukrainian,3879
+Marin County,White,Other White,37592
+Marin County,White,German,19970
+Marin County,White,Western European (all),102899
+Marin County,White,English,20236
+Marin County,White,Eastern European (all),14626
+Marin County,White,Other Western European,17361
+Napa County,White,Western European (all),37041
+San Francisco County,White,German,30451
+San Francisco County,White,North American (all),21125
+San Francisco County,White,Irish,36644
+San Francisco County,White,Italian,23295
+San Francisco County,White,English,30120
+San Francisco County,White,Western European (all),165904
+San Francisco County,White,Other White,75576
+San Francisco County,White,Other Western European,25919
+San Francisco County,White,Other Eastern European,7497
+San Francisco County,White,Eastern European (all),32323
+San Francisco County,White,French,8912
+San Francisco County,White,Russian,8571
+San Francisco County,White,Ukrainian,3453
+San Mateo County,White,North American (all),24580
+San Mateo County,White,Irish,25520
+San Mateo County,White,German,25024
+San Mateo County,White,Italian,22738
+San Mateo County,White,English,26372
+San Mateo County,White,Western European (all),135789
+San Mateo County,White,Other White,58459
+San Mateo County,White,Polish,5263
+San Mateo County,White,Other Western European,22372
+San Mateo County,White,French,5392
+San Mateo County,White,Other Eastern European,5395
+San Mateo County,White,Eastern European (all),25081
+San Mateo County,White,Canadian,1779
+San Mateo County,White,Russian,7403
+San Mateo County,White,Ukrainian,3051
+Santa Clara County,White,Other North American,34801
+Santa Clara County,White,Irish,42895
+Santa Clara County,White,English,52969
+Santa Clara County,White,Italian,39067
+Santa Clara County,White,North American (all),38835
+Santa Clara County,White,German,57070
+Santa Clara County,White,Scottish,8911
+Santa Clara County,White,Western European (all),271318
+Santa Clara County,White,Other White,120342
+Santa Clara County,White,Polish,9721
+Santa Clara County,White,Other Western European,50818
+Santa Clara County,White,French,9890
+Santa Clara County,White,Eastern European (all),46709
+Santa Clara County,White,Other Eastern European,10874
+Santa Clara County,White,Canadian,3786
+Santa Clara County,White,Russian,12224
+Santa Clara County,White,Ukrainian,6381
+Solano County,White,Other White,47626
+Solano County,White,Western European (all),79074
+Solano County,White,Other Western European,11684
+Solano County,White,Eastern European (all),6210
+Sonoma County,White,Other White,66544
+Sonoma County,White,English,34815
+Sonoma County,White,German,35537
+Sonoma County,White,Western European (all),174533
+Sonoma County,White,Other Western European,26813
+Sonoma County,White,Eastern European (all),14984
+Bay Area,White,Other North American,186393.0487
+Bay Area,White,Norwegian,36534.14565
+Bay Area,White,Irish,269971.245
+Bay Area,White,North American (all),207744.8872
+Bay Area,White,Italian,198267.0711
+Bay Area,White,German,294541.3605
+Bay Area,White,English,289798.9522
+Bay Area,White,Scottish,52671.53511
+Bay Area,White,Western European (all),1462379.913
+Bay Area,White,Other White,640686.1641
+Bay Area,White,Polish,53188.57962
+Bay Area,White,Other Western European,245556.1428
+Bay Area,White,Czechoslovakian,10118.87125
+Bay Area,White,French,54640.70465
+Bay Area,White,Hungarian,10365.89252
+Bay Area,White,Other Eastern European,48188.14908
+Bay Area,White,Eastern European (all),213929.4197
+Bay Area,White,Canadian,18548.59706
+Bay Area,White,Russian,51687.45037
+Bay Area,White,Romanian,7183.618521
+Bay Area,White,Ukrainian,24217.08513
