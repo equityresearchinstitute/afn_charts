@@ -4,8 +4,8 @@ const chartContainer = document.querySelector("#chart");
 const statusMessage = document.querySelector("#status");
 
 const colors = {
-  homeowners: "#176B78",
-  renters: "#F3B766"
+  homeowners: "rgb(178, 184, 190)",
+  renters: "#F68A33"
 };
 
 async function main() {
@@ -105,11 +105,11 @@ status.textContent = data.length
 
 if (!data.length) return;
 
-const margin = { top: 12, right: 20, bottom: 36, left: 130 };
+const margin = { top: 12, right: 30, bottom: 65, left: 225 };
 
 // Fit the container, with horizontal scrolling on very narrow screens.
 const width = Math.max(380, chartContainer.clientWidth);
-const height = margin.top + data.length * 44 + margin.bottom;
+const height = margin.top + data.length * 56 + margin.bottom;
 
 const svg = d3.select(chartContainer)
     .append("svg")
@@ -118,7 +118,7 @@ const svg = d3.select(chartContainer)
     .attr("role", "img")
     .attr(
     "aria-label",
-    `Homeownership and renting by ancestry: ${status.textContent}`
+    `Housing Tenure by Ancestry, 2024: ${status.textContent}`
     );
 
 // Convert a percentage value into a horizontal pixel position.
@@ -133,14 +133,30 @@ const y = d3.scaleBand()
     .padding(0.25);
 
 // Horizontal percentage axis.
-svg.append("g")
+const xAxis = svg.append("g")
+    .attr("class", "x-axis")
     .attr("transform", `translate(0, ${height - margin.bottom})`)
     .call(
     d3.axisBottom(x)
-        .tickValues([0, 0.25, 0.5, 0.75, 1])
+        .tickValues(d3.range(0, 1.01, 0.1))
         .tickFormat(d3.format(".0%"))
-        .tickSizeOuter(0)
+        .tickSize(0)
+        .tickPadding(12)
     );
+
+  // Style and angle the percent labels.
+  xAxis.selectAll("text")
+      .style("font-family", "inherit")
+      .style("font-size", '0.875rem')
+      .style("fill", "#555555")
+      .attr("text-anchor", "end")
+      .attr("transform", "rotate(-45)");
+
+  // Style the horizontal baseline.
+  xAxis.select(".domain")
+      .attr("stroke", "#DDDDDD");
+
+
 
 // Ancestry labels.
 svg.append("g")
@@ -148,9 +164,9 @@ svg.append("g")
     .call(d3.axisLeft(y).tickSize(0))
     .call(g => g.select(".domain").remove())
     .selectAll("text")
-    .style("font-size", "13px");
+    .style("font-size", "1rem");
 
-const percent = d3.format(".1%");
+const percent = d3.format(".0%");
 
 // Build one group for each ancestry row.
 const rows = svg.selectAll(".bar-row")
@@ -186,9 +202,9 @@ rows.append("text")
     .attr("y", d => y(d.ancestry) + y.bandwidth() / 2)
     .attr("text-anchor", "middle")
     .attr("dominant-baseline", "middle")
-    .style("font-size", "0.875rem")
+    .style("font-size", "1rem")
     .style("font-weight", "600")
-    .style("fill", "#FFFFFF")
+    .style("fill", "#000000")
     .style("pointer-events", "none")
     .text(d => percent(d.homeowners));
 
@@ -199,9 +215,9 @@ rows.append("text")
     .attr("y", d => y(d.ancestry) + y.bandwidth() / 2)
     .attr("text-anchor", "middle")
     .attr("dominant-baseline", "middle")
-    .style("font-size", "0.875rem")
+    .style("font-size", "1rem")
     .style("font-weight", "600")
-    .style("fill", "#FFFFFF")
+    .style("fill", "#000000")
     .style("pointer-events", "none")
     .text(d => percent(d.renters));
 }
