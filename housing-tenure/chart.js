@@ -108,7 +108,7 @@ if (!data.length) return;
 const margin = { top: 12, right: 30, bottom: 65, left: 225 };
 
 // Fit the container, with horizontal scrolling on very narrow screens.
-const width = Math.max(380, chartContainer.clientWidth);
+const width = Math.max(600, chartContainer.clientWidth);
 const height = margin.top + data.length * 56 + margin.bottom;
 
 const svg = d3.select(chartContainer)

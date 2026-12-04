@@ -6,16 +6,18 @@
   <title>Housing Tenure by Ancestry, 2024</title>
 
   <style>
+
+
     body {
         font-family: Barlow, sans-serif;
         font-size: 1.2rem;
         color: #222;
         margin: 0;
-        padding: 24px;
+        padding: 16px;
     }
 
     main {
-        max-width: 960px;
+        max-width: none;
         margin: auto;
         border-top: 3px solid #000;
         padding-top: 1rem;
@@ -133,7 +135,12 @@
         margin-right: 6px;
     }
 
+    * { 
+      box-sizing: border-box;
+    }
+
     #chart {
+      width: 100%;
         overflow-x: auto;
     }
 
