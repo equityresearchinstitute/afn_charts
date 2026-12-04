@@ -42,7 +42,13 @@ async function main() {
   }
 
   // Set removes repeated geography names.
-  const geographies = [...new Set(data.map(d => d.geography))].sort();
+  const geographies = [...new Set(data.map(d => d.geography))]
+    .sort((a, b) => {
+      if (a === b) return 0;
+      if (a === "Bay Area") return 1;
+      if (b === "Bay Area") return -1;
+      return a.localCompare(b);
+    });
 
   fillDropdown(geographySelect, geographies);
 
