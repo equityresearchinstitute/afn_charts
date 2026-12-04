@@ -148,7 +148,7 @@ const xAxis = svg.append("g")
   xAxis.selectAll("text")
       .style("font-family", "inherit")
       .style("font-size", '0.875rem')
-      .style("fill", "#555555")
+      .style("fill", "#000000")
       .attr("text-anchor", "end")
       .attr("transform", "rotate(-45)");
 
