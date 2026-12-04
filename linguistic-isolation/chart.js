@@ -208,12 +208,6 @@ function drawChart(data) {
         .tickPadding(10)
     );
 
-  yAxis.select(".domain").remove();
-
-  yAxis.selectAll("text")
-    .style("font-family", "inherit")
-    .style("font-size", "1rem")
-    .style("fill", "#555555");
 
   // One column per ancestry group.
   const bars = svg.selectAll(".column")
