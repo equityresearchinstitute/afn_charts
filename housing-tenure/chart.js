@@ -47,7 +47,7 @@ async function main() {
       if (a === b) return 0;
       if (a === "Bay Area") return 1;
       if (b === "Bay Area") return -1;
-      return a.localCompare(b);
+      return a.localeCompare(b);
     });
 
   fillDropdown(geographySelect, geographies);
@@ -187,8 +187,11 @@ rows.append("rect")
     .attr("width", d => x(d.homeowners) - x(0))
     .attr("height", y.bandwidth())
     .attr("fill", colors.homeowners)
-    .append("title")
-    .text(d => `${d.ancestry}: ${percent(d.homeowners)} homeowners`);
+    .on("pointerenter", (event, d) => {
+      showTooltip(event, d, "Homeowners", d.homeowners);
+    })
+    .on("pointermove", moveTooltip)
+    .on("pointerleave pointercancel", hideTooltip);
 
 // Renters: starts where the homeowners segment ends.
 rows.append("rect")
@@ -198,9 +201,11 @@ rows.append("rect")
     )
     .attr("height", y.bandwidth())
     .attr("fill", colors.renters)
-    .append("title")
-    .text(d => `${d.ancestry}: ${percent(d.renters)} renters`);
-
+    .on("pointerenter", (event, d) => {
+      showTooltip(event, d, "Renters", d.renters);
+    })
+    .on("pointermove", moveTooltip)
+    .on("pointerleave pointercancel", hideTooltip);
 
 // Homeowner labels.
 rows.append("text")
@@ -227,4 +232,48 @@ rows.append("text")
     .style("pointer-events", "none")
     .text(d => percent(d.renters));
 }
-    
+
+const tip = d3.select("#tooltip");
+tip.property("hidden", true);
+
+  function moveTooltip(event) {
+    if (tip.empty()) return;
+
+    const bounds = tip.node().getBoundingClientRect();
+
+    tip
+      .style("left", `${Math.max(
+        12,
+        Math.min(
+          event.clientX + 14,
+          window.innerWidth - bounds.width - 12
+        )
+      )}px`)
+      .style("top", `${Math.max(
+        12,
+        Math.min(
+          event.clientY + 14,
+          window.innerHeight - bounds.height - 12
+        )
+      )}px`);
+  }
+
+function showTooltip(event, d, category, value) {
+  const percent = d3.format(".0%");
+  
+  tip
+    .text(
+      `${d.ancestry}\n` +
+      `${geographySelect.value} · ${populationSelect.value}\n` +
+      `${category}: ${percent(value)}`
+    )
+    .property("hidden", false);
+
+  moveTooltip(event);
+}
+
+function hideTooltip() {
+  tip.property("hidden", true);
+}
+
+  // Styled mouseovers, using your existing tooltip element.
